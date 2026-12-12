@@ -1,9 +1,37 @@
 {
-  "updated_at": "2026-12-12 07:04:35",
-  "latest_date": "2026-12-12",
-  "today_new_count": 1,
+  "updated_at": "2026-12-13 05:50:00",
+  "latest_date": "2026-12-13",
+  "today_new_count": 2,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "应用运维工程师",
+      "company": "北京鹍智科技有限责任公司",
+      "city": "北京",
+      "salary": "10-18k",
+      "date": "2026-12-03",
+      "url": "https://www.liepin.com/job/1987115725.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "熟悉 Linux、Docker/K8s、Prometheus、MySQL/Redis 运维及 Shell/Python 脚本",
+      "gap": "需要具备3年以上应用系统运维经验，企业规模较小",
+      "added_date": "2026-12-13",
+      "id": "北京鹍智|应用运维工程师|北京"
+    },
+    {
+      "title": "大模型安全方向解决方案专家-安全与风控",
+      "company": "字节跳动",
+      "city": "北京",
+      "salary": "未知",
+      "date": "近期",
+      "url": "https://jobs.bytedance.com/experienced/m/position/detail/7670478575637416197",
+      "verify_status": "摘要快照·待核实",
+      "track": "AI部署/交付运维",
+      "match": "契合大模型落地、解决方案与部署安全对接能力",
+      "gap": "正文受登录墙限制，需点开核对完整JD及大模型安全专家具体年限要求",
+      "added_date": "2026-12-13",
+      "id": "字节跳动|大模型安全方向解决方案专家安全与风控|北京"
+    },
     {
       "title": "网络运维工程师-稳定性方向",
       "company": "字节跳动",
