@@ -1,9 +1,37 @@
 {
-  "updated_at": "2026-12-15 09:03:07",
-  "latest_date": "2026-12-15",
-  "today_new_count": 0,
+  "updated_at": "2026-12-16 10:04:07",
+  "latest_date": "2026-12-16",
+  "today_new_count": 2,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "服务器运维工程师",
+      "company": "德龙钢铁集团",
+      "city": "天津",
+      "salary": "10-15k",
+      "date": "近期",
+      "url": "https://www.liepin.com/job/1984719107.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "大型企业甲方直招，熟悉 Linux、Kafka、Zabbix 监控及日常系统运维",
+      "gap": "硬性要求精通 Oracle RAC/DG 数据库集群运维，求职者在此项上存在技能差距",
+      "added_date": "2026-12-16",
+      "id": "德龙钢铁|服务器运维工程师|天津"
+    },
+    {
+      "title": "运维经理",
+      "company": "中美联泰大都会人寿保险有限公司 / 联合投资",
+      "city": "北京",
+      "salary": "23-45k",
+      "date": "2026-12-15",
+      "url": "https://www.liepin.com/job/1987337229.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "金融保险行业甲方直招，契合求职者寻求金融等甲方自招核心目标的画像",
+      "gap": "偏向运维团队管理与运维体系规划，要求1-3年及以上经验，需具备一定统筹管理能力",
+      "added_date": "2026-12-16",
+      "id": "中美联泰大都会人寿保险/联合投资|运维经理|北京"
+    },
     {
       "title": "高级基础架构运维工程师（网络与云方向）",
       "company": "北京梧桐宇舟科技有限公司",
