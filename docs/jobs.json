@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-16 10:04:07",
-  "latest_date": "2026-12-16",
-  "today_new_count": 2,
+  "updated_at": "2026-12-17 00:53:38",
+  "latest_date": "2026-12-17",
+  "today_new_count": 1,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "AI应用工程师（FDE方向）",
+      "company": "贝壳找房（北京）科技有限公司",
+      "city": "北京",
+      "salary": "薪资面议",
+      "date": "近期",
+      "url": "https://www.nowcoder.com/jobs/detail/475979?urlSource=sitemap",
+      "verify_status": "原网页已核验",
+      "track": "AI部署/交付运维",
+      "match": "契合大模型私有化部署、AI交付与FDE现场实施要求，熟悉大模型边界及Prompt工程",
+      "gap": "偏向业务端FDE闭环落地，运维基础设施重度维护经验要求较少",
+      "added_date": "2026-12-17",
+      "id": "贝壳找房|ai应用工程师fde方向|北京"
+    },
     {
       "title": "服务器运维工程师",
       "company": "德龙钢铁集团",
