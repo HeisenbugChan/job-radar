@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-17 20:40:05",
-  "latest_date": "2026-12-17",
-  "today_new_count": 0,
+  "updated_at": "2026-12-18 20:16:28",
+  "latest_date": "2026-12-18",
+  "today_new_count": 1,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "FDE产品经理",
+      "company": "美团",
+      "city": "北京",
+      "salary": "20-50k·15薪",
+      "date": "2026-08-25",
+      "url": "https://www.liepin.com/job/1983802043.shtml",
+      "verify_status": "原网页已核验",
+      "track": "AI部署/交付运维",
+      "match": "大厂FDE前沿部署与AI能力落地岗位，匹配AI应用交付方向",
+      "gap": "偏向产品与业务协同，技术运维背景需兼顾业务交付闭环",
+      "added_date": "2026-12-18",
+      "id": "美团|fde产品经理|北京"
+    },
     {
       "title": "AI应用工程师（FDE方向）",
       "company": "贝壳找房（北京）科技有限公司",
