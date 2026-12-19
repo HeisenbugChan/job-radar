@@ -1,9 +1,37 @@
 {
-  "updated_at": "2026-12-18 20:16:28",
-  "latest_date": "2026-12-18",
-  "today_new_count": 1,
+  "updated_at": "2026-12-19 19:42:23",
+  "latest_date": "2026-12-19",
+  "today_new_count": 2,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "SRE工程师",
+      "company": "字节跳动",
+      "city": "北京",
+      "salary": "未知",
+      "date": "2026-11-28",
+      "url": "https://jobs.bytedance.com/experienced/m/position/detail/6729760857376426251",
+      "verify_status": "摘要快照·待核实",
+      "track": "大数据/系统运维",
+      "match": "大厂推荐架构团队SRE岗位，符合 Linux 及系统运维背景",
+      "gap": "正文受登录墙限制，需点开核对完整JD",
+      "added_date": "2026-12-19",
+      "id": "字节跳动|sre工程师|北京"
+    },
+    {
+      "title": "FDE工程师（创意AIGC方向）-广告业务",
+      "company": "字节跳动",
+      "city": "北京",
+      "salary": "未知",
+      "date": "2026-12-01",
+      "url": "https://jobs.bytedance.com/experienced/position/7688948178565073205/detail",
+      "verify_status": "摘要快照·待核实",
+      "track": "AI部署/交付运维",
+      "match": "字节跳动广告业务FDE前线部署工程师，深入业务场景通过AI落地解决方案，符合AI交付方向。",
+      "gap": "正文受登录墙限制，需核对具体软硬件栈及工作年限硬性要求。",
+      "added_date": "2026-12-19",
+      "id": "字节跳动|fde工程师创意aigc方向广告业务|北京"
+    },
     {
       "title": "FDE产品经理",
       "company": "美团",
