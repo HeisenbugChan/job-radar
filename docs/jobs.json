@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-19 19:42:23",
-  "latest_date": "2026-12-19",
-  "today_new_count": 2,
+  "updated_at": "2026-12-20 19:50:02",
+  "latest_date": "2026-12-20",
+  "today_new_count": 1,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "系统运维工程师（Ceph存储方向）",
+      "company": "公安部第一研究所",
+      "city": "北京",
+      "salary": "20-25k",
+      "date": "2026-11-08",
+      "url": "https://www.liepin.com/job/1982605393.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "属于体制内科研单位甲方直招，契合 Linux 集群运维与分布式存储背景。",
+      "gap": "要求 2 年以上 Ceph 生产环境运维经验，候选人在超大规模分布式存储方面经验尚浅。",
+      "added_date": "2026-12-20",
+      "id": "公安部第一研究所|系统运维工程师ceph存储方向|北京"
+    },
     {
       "title": "SRE工程师",
       "company": "字节跳动",
