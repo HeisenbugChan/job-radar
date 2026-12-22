@@ -1,9 +1,37 @@
 {
-  "updated_at": "2026-12-21 22:39:31",
-  "latest_date": "2026-12-21",
-  "today_new_count": 0,
+  "updated_at": "2026-12-22 21:43:18",
+  "latest_date": "2026-12-22",
+  "today_new_count": 2,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "服务台工程师",
+      "company": "公安部大数据中心",
+      "city": "北京",
+      "salary": "6-10k",
+      "date": "2026-12-11",
+      "url": "https://www.liepin.com/job/1984477773.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "央国企/政府直招的大数据相关事业单位运维岗位，完全符合甲方自招核心目标。",
+      "gap": "侧重热线值班与工单流转，与底层大数据平台运维相比偏向IT服务支持。",
+      "added_date": "2026-12-22",
+      "id": "公安部大数据中心|服务台工程师|北京"
+    },
+    {
+      "title": "容器运维工程师",
+      "company": "云听",
+      "city": "北京",
+      "salary": "12-20k·13薪",
+      "date": "2026-11-27",
+      "url": "https://www.liepin.com/job/1984871629.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "央视总台旗下音频客户端甲方直招，熟悉Docker/K8s及Linux、Python/Shell运维。",
+      "gap": "要求3-5年容器集群实际生产级运维经验。",
+      "added_date": "2026-12-22",
+      "id": "云听|容器运维工程师|北京"
+    },
     {
       "title": "系统运维工程师（Ceph存储方向）",
       "company": "公安部第一研究所",
