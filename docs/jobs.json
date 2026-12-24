@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-23 21:24:23",
-  "latest_date": "2026-12-23",
-  "today_new_count": 0,
+  "updated_at": "2026-12-24 21:31:06",
+  "latest_date": "2026-12-24",
+  "today_new_count": 1,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "FDE 行业交付专家（AI+BI）",
+      "company": "广州思迈特软件有限公司",
+      "city": "北京",
+      "salary": "20-40k",
+      "date": "近期",
+      "url": "https://www.liepin.com/job/1982682137.shtml",
+      "verify_status": "原网页已核验",
+      "track": "AI部署/交付运维",
+      "match": "匹配AI应用交付、大模型落地与企业级数据平台实施背景。",
+      "gap": "要求5年以上大数据及行业驻场交付经验。",
+      "added_date": "2026-12-24",
+      "id": "广州思迈特软件|fde行业交付专家ai+bi|北京"
+    },
     {
       "title": "服务台工程师",
       "company": "公安部大数据中心",
