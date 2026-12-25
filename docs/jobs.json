@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-24 21:31:06",
-  "latest_date": "2026-12-24",
+  "updated_at": "2026-12-25 21:21:49",
+  "latest_date": "2026-12-25",
   "today_new_count": 1,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "高级运维工程师JD",
+      "company": "北京华恒友信科技有限公司",
+      "city": "北京",
+      "salary": "12-15k·14薪",
+      "date": "近期",
+      "url": "https://www.liepin.com/job/1917079871.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "精通 Linux，熟悉 Docker 容器技术及 Kafka、MySQL 等组件运维。",
+      "gap": "要求5-10年经验，候选人需评估自身年限匹配度。",
+      "added_date": "2026-12-25",
+      "id": "北京华恒友信|高级运维工程师jd|北京"
+    },
     {
       "title": "FDE 行业交付专家（AI+BI）",
       "company": "广州思迈特软件有限公司",
