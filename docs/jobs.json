@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-26 20:40:45",
-  "latest_date": "2026-12-26",
+  "updated_at": "2026-12-27 20:53:02",
+  "latest_date": "2026-12-27",
   "today_new_count": 1,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "数据库管理岗(J20904)",
+      "company": "阳光数智科技有限责任公司",
+      "city": "北京",
+      "salary": "20-35k·14薪",
+      "date": "2天前",
+      "url": "https://www.liepin.com/job/1984151289.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "阳光保险集团全资子公司甲方直招，符合金融甲方自招背景，具备Linux及Python运维脚本要求。",
+      "gap": "要求8年以上数据库运维经验且精通MySQL/Oracle等传统DBA，候选人在大数据组件及大模型部署方面更擅长。",
+      "added_date": "2026-12-27",
+      "id": "阳光数智|数据库管理岗j20904|北京"
+    },
     {
       "title": "FDE前沿部署工程师",
       "company": "以太之心",
