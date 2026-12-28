@@ -1,9 +1,37 @@
 {
-  "updated_at": "2026-12-27 20:53:02",
-  "latest_date": "2026-12-27",
-  "today_new_count": 1,
+  "updated_at": "2026-12-28 23:56:25",
+  "latest_date": "2026-12-28",
+  "today_new_count": 2,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "IT运维工程师(J10097)",
+      "company": "中景芯创集成电路(北京)有限公司",
+      "city": "北京",
+      "salary": "13-30k·15薪",
+      "date": "2026-10-20",
+      "url": "https://www.liepin.com/job/1986232059.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "半导体制造企业自招甲方，具备 Linux、SQL 及 Python 基础。",
+      "gap": "主要负责 ERP/OA 等企业信息化系统运维，缺乏大数据集群与大模型部署经验。",
+      "added_date": "2026-12-28",
+      "id": "中景芯创集成电路|it运维工程师j10097|北京"
+    },
+    {
+      "title": "AI交付高级工程师",
+      "company": "纷美包装",
+      "city": "北京",
+      "salary": "15-20k·14薪",
+      "date": "2026-10-10",
+      "url": "https://www.liepin.com/job/1986034689.shtml",
+      "verify_status": "原网页已核验",
+      "track": "AI部署/交付运维",
+      "match": "匹配大模型、RAG、Agent应用落地及系统部署集成职责",
+      "gap": "需要强化Python脚本开发及知识库平台实际搭建经验",
+      "added_date": "2026-12-28",
+      "id": "纷美包装|ai交付高级工程师|北京"
+    },
     {
       "title": "数据库管理岗(J20904)",
       "company": "阳光数智科技有限责任公司",
