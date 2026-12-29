@@ -1,9 +1,37 @@
 {
-  "updated_at": "2026-12-28 23:56:25",
-  "latest_date": "2026-12-28",
+  "updated_at": "2026-12-29 22:45:50",
+  "latest_date": "2026-12-29",
   "today_new_count": 2,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "AI 技术方向FDE（前沿部署工程师）",
+      "company": "用友网络",
+      "city": "北京",
+      "salary": "30-50k",
+      "date": "2026-12-15",
+      "url": "https://www.liepin.com/job/1984340319.shtml",
+      "verify_status": "原网页已核验",
+      "track": "AI部署/交付运维",
+      "match": "知名企业直招，契合大模型落地、系统部署及AI交付方向，符合画像",
+      "gap": "要求3年以上交付经验，熟悉用友产品架构及部分Go/Java企业集成开发",
+      "added_date": "2026-12-29",
+      "id": "用友网络|ai技术方向fde前沿部署工程师|北京"
+    },
+    {
+      "title": "交付工程师—阿里北京杭州· Career FDE",
+      "company": "阿里巴巴",
+      "city": "北京",
+      "salary": "30-45K",
+      "date": "2026-12-22",
+      "url": "https://fdesandbox.zhizuobiao.com/careerfde/do/jobs/j236",
+      "verify_status": "原网页已核验",
+      "track": "AI部署/交付运维",
+      "match": "大厂直招FDE交付岗位，符合AI应用架构、落地与大模型场景交付",
+      "gap": "要求熟练掌握Java/Python/Node.js其中一种及Agentic AI架构开发经验",
+      "added_date": "2026-12-29",
+      "id": "阿里巴巴|交付工程师阿里北京杭州·careerfde|北京"
+    },
     {
       "title": "IT运维工程师(J10097)",
       "company": "中景芯创集成电路(北京)有限公司",
