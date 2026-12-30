@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-29 22:45:50",
-  "latest_date": "2026-12-29",
-  "today_new_count": 2,
+  "updated_at": "2026-12-30 21:53:10",
+  "latest_date": "2026-12-30",
+  "today_new_count": 1,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "云平台运维工程师",
+      "company": "公安部大数据中心",
+      "city": "北京",
+      "salary": "12-20k",
+      "date": "2026-12-21",
+      "url": "https://www.liepin.com/job/1984477753.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "具备银行生产级大数据平台运维背景，契合政府直招单位的大数据/云平台运维要求，掌握Linux与脚本编写。",
+      "gap": "要求3年以上云运维经验及部分智算/AI算力运维经验，求职者不具备GPU/智算中心相关背景。",
+      "added_date": "2026-12-30",
+      "id": "公安部大数据中心|云平台运维工程师|北京"
+    },
     {
       "title": "AI 技术方向FDE（前沿部署工程师）",
       "company": "用友网络",
