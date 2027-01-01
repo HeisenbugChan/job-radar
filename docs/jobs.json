@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-31 22:06:44",
-  "latest_date": "2026-12-31",
-  "today_new_count": 5,
+  "updated_at": "2027-01-01 22:43:58",
+  "latest_date": "2027-01-01",
+  "today_new_count": 1,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "北京大数据运维工程师招聘",
+      "company": "58同城",
+      "city": "北京",
+      "salary": "20-35k·15薪",
+      "date": "2024年10月11日",
+      "url": "https://www.liepin.com/job/1969341585.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "具备Linux及主流大数据组件（Hadoop/Hbase/Spark/Hive/Kafka等）运维经验，熟悉Python脚本。",
+      "gap": "要求3年以上大数据业务维护经验，候选人具体年限未知；部分提及ClickHouse及大规模集群经验。",
+      "added_date": "2027-01-01",
+      "id": "58同城|北京大数据运维工程师招聘|北京"
+    },
     {
       "title": "云平台运维工程师",
       "company": "三一集团",
