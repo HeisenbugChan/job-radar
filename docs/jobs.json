@@ -1,9 +1,23 @@
 {
-  "updated_at": "2027-01-01 22:43:58",
-  "latest_date": "2027-01-01",
+  "updated_at": "2027-01-02 21:17:00",
+  "latest_date": "2027-01-02",
   "today_new_count": 1,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "工业AI核心产品工程师（Core Dev）",
+      "company": "汇洲智能技术集团股份有限公司",
+      "city": "北京",
+      "salary": "30-40k",
+      "date": "2026-12-24",
+      "url": "https://www.liepin.com/job/1984850123.shtml",
+      "verify_status": "原网页已核验",
+      "track": "AI部署/交付运维",
+      "match": "要求Python、容器化部署及RAG/Agent相关经验，与候选人的Python和AI交付背景契合。",
+      "gap": "要求3年以上软件研发经验及复杂系统架构能力，对纯运维背景的候选人工程开发要求偏高。",
+      "added_date": "2027-01-02",
+      "id": "汇洲智能技术|工业ai核心产品工程师coredev|北京"
+    },
     {
       "title": "北京大数据运维工程师招聘",
       "company": "58同城",
@@ -969,20 +983,6 @@
       "gap": "要求3年以上Hadoop大数据平台运维经验",
       "added_date": "2026-11-23",
       "id": "杭州剑齿虎|hadoop运维工程师|北京"
-    },
-    {
-      "title": "大数据运维工程师",
-      "company": "58同城",
-      "city": "北京",
-      "salary": "20-35k·15薪",
-      "date": "近期",
-      "url": "https://m.liepin.com/job/1969341585.shtml",
-      "verify_status": "原网页已核验",
-      "track": "大数据/系统运维",
-      "match": "匹配Hadoop/Hbase/Spark/Flink/Kafka及Python运维",
-      "gap": "要求3年以上大数据业务维护经验",
-      "added_date": "2026-11-23",
-      "id": "58同城|大数据运维工程师|北京"
     },
     {
       "title": "hadoop大数据运维工程师",
